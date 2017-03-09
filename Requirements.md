@@ -2,7 +2,7 @@
 
 ### USABILITY REQUIREMENTS (what the program should look like?)
 
-[X] check this
+- [ ] check this
 
 ### RELIABILITY REQUIREMENTS (how reliable the system should be?)
 
