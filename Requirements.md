@@ -2,6 +2,8 @@
 
 ### USABILITY REQUIREMENTS (what the program should look like?)
 
+[X] check this
+
 ### RELIABILITY REQUIREMENTS (how reliable the system should be?)
 
 ### PERFORMANCE REQUIREMENTS (how efficient should the system be?)
